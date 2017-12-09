@@ -1,1 +1,1 @@
-(C:\xampp\htdocs\FotoLageLand.jpg)
+url("../xampp/htdocs/FotoLageLand.jpg");
